@@ -1,0 +1,6 @@
+rootProject.name = 'EasyQuote QA Automation'
+include ':at-eq-rest'
+include ':at-eq-ui'
+
+project(':at-eq-rest').projectDir = "$rootDir/at-eq-rest" as File
+project(':at-eq-ui').projectDir = "$rootDir/at-eq-ui" as File

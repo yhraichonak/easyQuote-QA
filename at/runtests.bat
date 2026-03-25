@@ -1,0 +1,1 @@
+gradlew.bat clean :at-eq-ui:uiTest :at-eq-ui:allureReport :at-eq-ui:allureServe -Dcucumber.options="--tags '@all and not @skipheadless and not @knownissue and not @skip'" -DmaxRetries=0

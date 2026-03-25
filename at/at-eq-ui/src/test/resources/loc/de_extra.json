@@ -1,0 +1,92 @@
+{
+  "PROFILE_EXTRA": {
+    "ACTIVITIES": "Aktivitäten",
+    "APPOINTMENTS": "Ernennungen",
+    "TASKS": "Aufgaben",
+    "QUOTES": "Zitieren",
+    "OPPORTUNITIES": "Möglichkeiten",
+    "ACCOUNTS_CONTACTS": "Konten und Kontakte",
+    "SYNCHRONIZATION": "Synchronisierung"
+  },
+  "COMMON_EXTRA": {
+    "ACTIVATED": "Rabatt wurde erfolgreich aktiviert",
+    "DEACTIVATED": "Rabatt wurde erfolgreich deaktiviert",
+    "UPLOAD_DATA": "Daten hochladen",
+    "LOGOUT": "Ausloggen"
+  },
+  "MARGIN_EXTRA": {
+    "ALREADY_EXISTS": "The same Margin already exists DE."
+  },
+  "COUNTRY_EXTRA": {
+    "ISO_EXISTS": "The given ISO Code has already taken DE."
+  },
+  "VENDOR_EXTRA": {
+    "NAME_EXISTS": " The name has already been taken DE.",
+    "ISO_TAKEN": "The short code has already been taken DE."
+  },
+  "DISCOUNT_EXTRA": {
+    "ALREADY_EXISTS": "Discount with the same Duration for the given Country and Vendor already exists DE.",
+    "MIN_LIMIT": "The minimum limit must be at least 0 DE.",
+    "YEAR": "Jahr"
+  },
+  "WW_EXTRA": {
+    "OPPORTUNITIES_IMPORTED":"Verkaufschancen wurden erfolgreich importiert",
+    "NATURE_OF_SERVICE": "Aard van de dienstverlening",
+    "REN_MONTH": "Verlengingsmaand",
+    "REN_YEAR": "Verlengingsjaar",
+    "OPPORTUNITY_NAME": "Opportunity naam",
+    "HARDWARE_STATUS": "Hardwarestatus",
+    "REGION": "Regio",
+    "START_DATE": "Begin datum",
+    "END_DATE": "Einddatum",
+    "TYPE": "Type",
+    "VALUE": "Waarde",
+    "ESTIMATED_UPSELL_AMOUNT": "Geschat upsell-bedrag",
+    "REMARKS": "Opmerkingen",
+    "HAS_HIGHER_SLA": "Heeft een hogere SLA",
+    "IS_MULTI_YEAR": "Is meerjarig",
+    "HAS_ADDITIONAL_HARDWARE": "Heeft extra hardware",
+    "HAS_SERVICE_CREDITS": "Heb servicetegoeden",
+
+    "MARGIN": "Marge",
+    "SLA": "SLA",
+    "COMPETITION": "Concurrentie",
+    "DELAYED_EXPECTED_ORDER": "Vertraagd - Verwachte bestelling",
+    "NOTES": "Notities",
+    "PURCHASE_PRICE": "Aankoopprijs",
+    "LIST_PRICE": "Catalogusprijs",
+    "CLOSING_DATE": "Sluitingsdatum",
+    "END_USER": "Eindgebruiker",
+    "SALES_UNIT": "Verkoop eenheid",
+    "ACCOUNT_MANAGER": "Account Manager"
+
+
+  },
+  "DEAD_EXTRA": {
+    "DECOMMISSIONED": "Decommissioned DE"
+  },
+  "PIPELINER_EXTRA": {
+    "PREPARATION": "Preparation",
+    "SPECIAL_BID_REQUIRED": "Special_Bid_Required",
+    "QUOTE_READY": "Quote_Ready",
+    "CUSTOMER_CONTACT": "Customer_Contact",
+    "CUST_ORDER_OK": "Cust_Order_Ok",
+    "PO_PLACED": "PO_Placed",
+    "PROCESSED_IN_MC": "Processed_in_MC",
+    "CLOSED": "Closed",
+    "PROFORMA_ORDERED": "Proforma_Ordered"
+  },
+  "STAGES_EXTRA": {
+    "MARGIN_AND_TAX": "Ränder",
+    "MAPPING_REVIEW": "Mapping-Überprüfung",
+    "MAPPING": "Kartierung"
+  },
+  "QUOTE_EXTRA": {
+    "ATTACH_ADDRESS": "Adressen Anhängen",
+    "ATTACH_CONTACT": "Kontakt Anhängen"
+  },
+  "MAPPING_EXTRA": {
+    "EDITABLE": "Make editable DE",
+    "DEFAULT": "Standardwert"
+  }
+}

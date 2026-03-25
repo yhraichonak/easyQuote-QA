@@ -1,0 +1,90 @@
+{
+  "PROFILE_EXTRA": {
+    "ACTIVITIES": "Activité",
+    "APPOINTMENTS": "Rendez-vous",
+    "TASKS": "Tâches",
+    "QUOTES": "Citations",
+    "OPPORTUNITIES": "Opportunités",
+    "ACCOUNTS_CONTACTS": "Comptes et Contacts",
+    "SYNCHRONIZATION": "Synchronisation"
+  },
+  "COMMON_EXTRA": {
+    "ACTIVATED": "La réduction est activée avec succès",
+    "DEACTIVATED": "La réduction a été désactivée avec succès",
+    "UPLOAD_DATA": "Télécharger des données",
+    "LOGOUT": "Se déconnecter"
+  },
+  "MARGIN_EXTRA": {
+    "ALREADY_EXISTS": "The same Margin already exists FR."
+  },
+  "COUNTRY_EXTRA": {
+    "ISO_EXISTS": "The given ISO Code has already taken FR."
+  },
+  "VENDOR_EXTRA": {
+    "NAME_EXISTS": " The name has already been taken FR.",
+    "ISO_TAKEN": "The short code has already been taken FR."
+  },
+  "DISCOUNT_EXTRA": {
+    "ALREADY_EXISTS": "Discount with the same Duration for the given Country and Vendor already exists FR.",
+    "MIN_LIMIT": "The minimum limit must be at least 0 FR.",
+    "YEAR": "an"
+  },
+  "WW_EXTRA": {
+    "OPPORTUNITIES_IMPORTED":"Les opportunités sont importées avec succès",
+    "NATURE_OF_SERVICE": "Nature du service",
+    "REN_MONTH": "Mois de renouvellement",
+    "REN_YEAR": "Année de renouvellement",
+    "OPPORTUNITY_NAME": "matches:Nom.*de.*opportun.*",
+    "HARDWARE_STATUS": "État du matériel",
+    "REGION": "Région",
+    "START_DATE": "matches:Date de.*but",
+    "END_DATE": "Date de fin",
+    "TYPE": "Taper",
+    "VALUE": "Valeur",
+    "ESTIMATED_UPSELL_AMOUNT": "Montant estimé de la vente incitative",
+    "REMARKS": "Remarques",
+    "HAS_HIGHER_SLA": "matches:A un SLA plus.*",
+    "IS_MULTI_YEAR": "Est pluriannuel",
+    "HAS_ADDITIONAL_HARDWARE": "A du matériel supplémentaire",
+    "HAS_SERVICE_CREDITS": "Avoir des crédits de service",
+    "MARGIN": "Marge",
+    "SLA": "SLA",
+    "COMPETITION": "Concours",
+    "DELAYED_EXPECTED_ORDER": "Retardé - Commande attendue",
+    "NOTES": "Remarques",
+    "PURCHASE_PRICE": "matches:Prix.*achat",
+    "LIST_PRICE": "Liste des prix",
+    "CLOSING_DATE": "Date de clôture",
+    "END_USER": "Utilisateur final",
+    "SALES_UNIT": "Unité de vente",
+    "ACCOUNT_MANAGER": "Gestionnaire de compte"
+
+  },
+  "DEAD_EXTRA": {
+    "DECOMMISSIONED": "Decommissioned FR"
+  },
+  "PIPELINER_EXTRA": {
+    "PREPARATION": "Preparation",
+    "SPECIAL_BID_REQUIRED": "Special_Bid_Required",
+    "QUOTE_READY": "Quote_Ready",
+    "CUSTOMER_CONTACT": "Customer_Contact",
+    "CUST_ORDER_OK": "Cust_Order_Ok",
+    "PO_PLACED": "PO_Placed",
+    "PROCESSED_IN_MC": "Processed_in_MC",
+    "CLOSED": "Closed",
+    "PROFORMA_ORDERED": "Proforma_Ordered"
+  },
+  "STAGES_EXTRA": {
+    "MARGIN_AND_TAX": "Marges",
+    "MAPPING_REVIEW": "Examen de la cartographie",
+    "MAPPING": "Cartographie"
+  },
+  "QUOTE_EXTRA": {
+    "ATTACH_ADDRESS": "Joindre L'adresse",
+    "ATTACH_CONTACT": "Joindre un Contact"
+  },
+  "MAPPING_EXTRA": {
+    "EDITABLE": "Make editable FR",
+    "DEFAULT": "Valeur par défaut"
+  }
+}

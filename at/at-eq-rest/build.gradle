@@ -1,0 +1,33 @@
+test {
+   System.getProperties().remove('org.osgi.framework.system.capabilities')
+    retry {
+        failOnPassedAfterRetry = false
+        maxFailures = System.properties['maxFailures'] ? Integer.parseInt(System.properties['maxFailures']): 100
+        maxRetries = attempts
+    }
+    testLogging {
+        showStandardStreams = true
+    }
+    reports.junitXml.mergeReruns = true
+    systemProperties = System.properties
+    include '**/APITestsRunner.class'
+    forkEvery =10
+    ignoreFailures=true
+}
+
+task testParallel(type: Test) {
+    reports.junitXml.mergeReruns = true
+    retry {
+        failOnPassedAfterRetry = false
+        maxFailures = System.properties['maxFailures'] ? Integer.parseInt(System.properties['maxFailures']): 100
+        maxRetries = attempts
+    }
+    testLogging {
+        showStandardStreams = true
+    }
+    systemProperties = System.properties
+    include '**/APIParallelTestsRunner*.class'
+    forkEvery = 10
+    maxParallelForks = 6
+    ignoreFailures = true
+}

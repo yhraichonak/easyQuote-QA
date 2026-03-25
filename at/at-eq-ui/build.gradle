@@ -1,0 +1,87 @@
+dependencies {
+    implementation project(':at-eq-rest')
+    implementation project(':at-eq-rest').sourceSets.test.output
+    implementation 'com.codeborne:selenide:6.1.1'
+    implementation group: 'io.qameta.allure', name: 'allure-selenide', version: '2.17.2'
+}
+
+task "uiTest"(type: Test) {
+    retry {
+        failOnPassedAfterRetry = false
+        maxFailures = System.properties['maxFailures'] ? Integer.parseInt(System.properties['maxFailures']): 150
+        maxRetries = attempts
+    }
+    testLogging {
+        showStandardStreams = true
+    }
+    reports.junitXml.mergeReruns = true
+    systemProperties = System.properties
+    systemProperties["user.dir"]=projectDir.toString()
+    include '**/UITestsRunner*.class'
+    forkEvery =10
+    ignoreFailures=true
+}
+
+task "uiTestDry"(type: Test) {
+    reports.junitXml.mergeReruns = true
+    systemProperties = System.properties
+    include '**/UITestsDryRunner.class'
+    forkEvery =10
+    ignoreFailures=true
+}
+
+task "uiTestParallel"(type: Test) {
+    retry {
+        failOnPassedAfterRetry = false
+        maxFailures = System.properties['maxFailures'] ? Integer.parseInt(System.properties['maxFailures']): 150
+        maxRetries = attempts
+    }
+    testLogging {
+        showStandardStreams = true
+    }
+    reports.junitXml.mergeReruns = true
+    systemProperties = System.properties
+    systemProperties["user.dir"]=projectDir.toString()
+    include '**/UIParallelTestsRunner*.class'
+    maxParallelForks = 5
+    forkEvery =10
+    ignoreFailures=true
+}
+
+task "uiTestParallelWW"(type: Test) {
+    retry {
+        failOnPassedAfterRetry = false
+        maxFailures = System.properties['maxFailures'] ? Integer.parseInt(System.properties['maxFailures']): 150
+        maxRetries = attempts
+    }
+    testLogging {
+        showStandardStreams = true
+    }
+    reports.junitXml.mergeReruns = true
+    systemProperties = System.properties
+    systemProperties["user.dir"]=projectDir.toString()
+    include '**/UIWWParallelTestsRunner*.class'
+    maxParallelForks = 5
+    forkEvery =10
+    ignoreFailures=true
+}
+
+test {
+    testLogging {
+        showStandardStreams = true
+    }
+    dependsOn tasks.findAll {it.name.contains("uiTest")}
+    enabled = false
+}
+
+task testParallel(type: Test) {
+    testLogging {
+        showStandardStreams = true
+    }
+    reports.junitXml.mergeReruns = true
+    systemProperties = System.properties
+    include '**/*UIParallelTestsRunner*.class'
+    forkEvery =0
+    maxParallelForks=6
+    ignoreFailures=true
+}

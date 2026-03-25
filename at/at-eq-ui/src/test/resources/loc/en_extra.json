@@ -1,0 +1,89 @@
+{
+  "PROFILE_EXTRA": {
+    "ACTIVITIES": "Activities",
+    "APPOINTMENTS": "Appointments",
+    "TASKS": "Tasks",
+    "QUOTES": "Quotes",
+    "OPPORTUNITIES": "Opportunities",
+    "ACCOUNTS_CONTACTS": "Accounts & Contacts",
+    "SYNCHRONIZATION": "Synchronization"
+  },
+  "COMMON_EXTRA": {
+    "ACTIVATED": "Selected item has been activated!",
+    "DEACTIVATED": "Selected item has been deactivated!",
+    "UPLOAD_DATA": "Upload Data",
+    "LOGOUT": "Logout"
+  },
+  "MARGIN_EXTRA": {
+    "ALREADY_EXISTS": "The same Margin already exists."
+  },
+  "COUNTRY_EXTRA": {
+    "ISO_EXISTS": "The given ISO Code has already taken."
+  },
+  "VENDOR_EXTRA": {
+    "NAME_EXISTS": "The name has already been taken.",
+    "ISO_TAKEN": "The short code has already been taken."
+  },
+  "DISCOUNT_EXTRA": {
+    "ALREADY_EXISTS": "Discount with the same Duration for the given Country and Vendor already exists.",
+    "MIN_LIMIT": "The minimum limit must be at least 0.",
+    "YEAR": "Year"
+  },
+  "WW_EXTRA": {
+    "OPPORTUNITIES_IMPORTED":"Opportunities are successfully imported",
+    "NATURE_OF_SERVICE": "Nature Of Service",
+    "REN_MONTH": "Ren Month",
+    "REN_YEAR": "Ren Year",
+    "OPPORTUNITY_NAME": "Opportunity Name",
+    "HARDWARE_STATUS": "Hardware Status",
+    "REGION": "Region",
+    "START_DATE": "Start Date",
+    "END_DATE": "End Date",
+    "TYPE": "Type",
+    "MARGIN": "Margin",
+    "SLA": "SLA",
+    "COMPETITION": "Competition",
+    "DELAYED_EXPECTED_ORDER": "Delayed - Expected order",
+    "NOTES": "Notes",
+    "VALUE": "Value",
+    "ESTIMATED_UPSELL_AMOUNT": "Estimated upsell amount",
+    "REMARKS": "Remarks",
+    "HAS_HIGHER_SLA": "Has higher SLA",
+    "IS_MULTI_YEAR": "Is multi year",
+    "HAS_ADDITIONAL_HARDWARE": "Has additional hardware",
+    "HAS_SERVICE_CREDITS": "Have service credits",
+
+    "PURCHASE_PRICE": "Purchase Price",
+    "LIST_PRICE": "List Price",
+    "CLOSING_DATE": "Closing Date",
+    "END_USER": "End User",
+    "SALES_UNIT": "Sales Unit"
+  },
+  "DEAD_EXTRA": {
+    "DECOMMISSIONED": "Decommissioned"
+  },
+  "PIPELINER_EXTRA": {
+    "PREPARATION": "Preparation",
+    "SPECIAL_BID_REQUIRED": "Special_Bid_Required",
+    "QUOTE_READY": "Quote_Ready",
+    "CUSTOMER_CONTACT": "Customer_Contact",
+    "CUST_ORDER_OK": "Cust_Order_Ok",
+    "PO_PLACED": "PO_Placed",
+    "PROCESSED_IN_MC": "Processed_in_MC",
+    "CLOSED": "Closed",
+    "PROFORMA_ORDERED": "Proforma_Ordered"
+  },
+  "STAGES_EXTRA": {
+    "MARGIN_AND_TAX": "Margins & Tax",
+    "MAPPING_REVIEW": "Mapping Review",
+    "MAPPING": "Mapping"
+  },
+  "QUOTE_EXTRA": {
+    "ATTACH_ADDRESS": "Attach Address",
+    "ATTACH_CONTACT": "Attach Contact"
+  },
+  "MAPPING_EXTRA": {
+    "EDITABLE": "Make editable",
+    "DEFAULT": "Default value"
+  }
+}
